@@ -27,7 +27,7 @@ It also supports **image uploads** using Multer and Cloudinary, with validation 
 
 ### Backend
 - Node.js with Express
-- MongoDB / Mongoose (for database) *(adjust if you used another DB)*
+- MongoDB (for database)
 - Multer (file upload middleware)
 - Cloudinary (cloud image hosting)
 - Express Validator (input validation)
