@@ -23,7 +23,7 @@ It also supports **image uploads** using Multer and Cloudinary, with validation 
 ### Frontend
 - React (with Vite)
 - JSX Components
-- Axios (for API calls)
+
 
 ### Backend
 - Node.js with Express
@@ -112,12 +112,6 @@ Backend will run at `http://localhost:5000`.
 - `GET /api/products` → Get all products  
 - `PUT /api/products/:id` → Update product  
 - `DELETE /api/products/:id` → Delete product  
-
----
-
-## 📸 Screenshots (Optional)
-
-_Add some UI screenshots here if available._
 
 ---
 
